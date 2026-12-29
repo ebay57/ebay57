@@ -4,7 +4,7 @@
 
 **Mechatronics Engineer &nbsp;|&nbsp; Electronics & Communication Engineering (Double Major)**
 
-[![Portfolio Website](https://img.shields.io/badge/🌐_Portfolio_Website-esmabeyzaakboynuzyaltirakli.github.io-0ea5e9?style=for-the-badge)](https://esmabeyzaakboynuzyaltirakli.github.io/)
+[![Portfolio Website](https://img.shields.io/badge/🌐_Portfolio_Website-ebay57.github.io-0ea5e9?style=for-the-badge)](https://ebay57.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ebay57-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ebay57/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--1740--4290-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-1740-4290)
 
@@ -77,6 +77,6 @@ Mostly interested in **Software Development (`C#`, `ASP.NET MVC`, `.NET WinForms
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EsmaBeyzaAkboynuzYaltirakli&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsmaBeyzaAkboynuzYaltirakli&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ebay57&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebay57&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
