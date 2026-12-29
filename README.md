@@ -14,7 +14,7 @@
 
 ### 🖥️ Focus Areas
 Mechatronics Engineering graduate and Electronics & Communication Engineering double major student at **Kocaeli University**.  
-Mostly interested in **Software Development (`C#`, `ASP.NET MVC`, `.NET WinForms`, `SQL Server`)**, **Computer Vision & AI (`YOLO`, `Python`, `OpenCV`, `RNN`)**, **Embedded Systems (`ESP32`, `Raspberry Pi`, `Arduino`, `PIC16F887`)**, **Robotics & SLAM Simulation (`Unity`, `ZeroMQ`, `A*`, `Pure-Pursuit`)**, and **Industrial Automation (`Siemens S7-1200 PLC`, `SCL`)**.
+Mostly interested in **Software Development (`C#`, `ASP.NET MVC`, `.NET WinForms`, `SQL Server`)**, **Computer Vision & AI (`YOLO`, `Python`, `OpenCV`, `RNN`)**, **Embedded Systems (`ESP32`, `Raspberry Pi`, `Arduino`, `PIC16F887`)**, **Robotics & SLAM Simulation (`Unity`, `LiDAR`, `A*`, `Pure-Pursuit`)**, and **Industrial Automation (`Siemens S7-1200 PLC`, `SCL`)**.
 
 ---
 
@@ -31,7 +31,7 @@ Mostly interested in **Software Development (`C#`, `ASP.NET MVC`, `.NET WinForms
 | Project | Technologies | Highlights |
 | :--- | :--- | :--- |
 | **YOLOv8 & ANFIS Autonomous Ground Vehicle** | `Python`, `YOLOv8`, `MATLAB ANFIS`, `Raspberry Pi 4B`, `Arduino UNO` | 90% training / 79% real-time disease detection and targeted autonomous spraying (IJMSIT 2025) |
-| **Unity & LiDAR SLAM AGV Navigation** | `Unity`, `C#`, `Python`, `OpenCV`, `ZeroMQ / NetMQ` | 50m × 50m dynamic occupancy grid (`1000×1000`, Bresenham), **A\*** path planning & **Pure-Pursuit** tracking |
+| **Unity & LiDAR SLAM AGV Navigation** | `Unity`, `C#`, `Python`, `OpenCV`, `LiDAR SLAM` | 50m × 50m dynamic occupancy grid (`1000×1000`, Bresenham), **A\*** path planning & **Pure-Pursuit** tracking |
 | **ESP32 Smart Home IoT System** | `ESP32`, `ESP32-CAM`, `PHP`, `MySQL`, `C#` | Multi-sensor monitoring (gas, rain, light, temp, motion) with camera alerts, web & desktop control |
 | **C# .NET WinForms Applications** | `C#`, `.NET WinForms`, `SQL Server` | TCDD YHT high-speed train ticketing UI and Student Information System (ÖBS) with grade curve & sorting |
 | **YOLO T-Cell Classification** | `Python`, `YOLOv5`, `Computer Vision` | Classifying healthy vs. diseased T-cells from electron microscopy images |
