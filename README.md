@@ -7,7 +7,6 @@
 [![Portfolio Website](https://img.shields.io/badge/🌐_Portfolio_Website-esmabeyzaakboynuzyaltirakli.github.io-0ea5e9?style=for-the-badge)](https://esmabeyzaakboynuzyaltirakli.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ebay57-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ebay57/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--1740--4290-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-1740-4290)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:esmabeyzaakboynuz@gmail.com)
 
 </div>
 
